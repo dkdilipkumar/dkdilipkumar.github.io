@@ -1,4 +1,4 @@
-import { createRoot } from 'react-dom/client'
+import { createRoot, hydrateRoot } from 'react-dom/client'
 import App from './App.tsx'
 import '@fontsource-variable/inter'
 import '@fontsource-variable/manrope'
@@ -11,4 +11,8 @@ if (!root) {
   throw new Error("The application root element is missing.");
 }
 
-createRoot(root).render(<App />);
+if (root.hasChildNodes()) {
+  hydrateRoot(root, <App />);
+} else {
+  createRoot(root).render(<App />);
+}

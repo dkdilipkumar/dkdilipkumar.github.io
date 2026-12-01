@@ -377,7 +377,7 @@ const Home = () => {
       <section className="section-space" id="contact-cta">
         <div className="page-container">
           <div className="relative overflow-hidden border border-border bg-surface px-6 py-12 md:px-12 md:py-16">
-            <div className="absolute inset-x-0 top-0 h-px bg-accent-rule" />
+            <div className="absolute inset-x-0 top-0 h-px bg-brand-blue/50" />
             <div className="grid gap-8 md:grid-cols-12 md:items-end">
               <div className="md:col-span-8">
                 <p className="eyebrow mb-4 text-brand-blue">Have a project in mind?</p>

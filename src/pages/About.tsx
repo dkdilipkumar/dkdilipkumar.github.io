@@ -43,7 +43,7 @@ const AboutPage = () => (
       <div className="page-container grid gap-12 py-16 md:grid-cols-12 md:py-24">
         <aside className="md:col-span-4">
           <div aria-label="Portrait placeholder for Dilip Kumar" className="relative flex aspect-[4/5] flex-col justify-between border border-border bg-background p-6" role="img">
-            <div className="absolute inset-x-6 top-6 h-px bg-accent-rule" />
+            <div className="absolute inset-x-6 top-6 h-px bg-brand-blue/50" />
             <span className="font-mono text-xs uppercase text-muted-foreground">Portrait</span>
             <div><span className="font-display text-7xl font-extrabold text-foreground md:text-8xl">DK</span><p className="mt-3 border-t border-border pt-3 font-mono text-xs uppercase text-muted-foreground">Photo to be supplied by DK</p></div>
             <span className="font-mono text-xs uppercase text-text-tertiary">India · Worldwide</span>

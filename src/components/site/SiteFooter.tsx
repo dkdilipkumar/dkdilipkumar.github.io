@@ -2,7 +2,14 @@ import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { serviceGroups, services } from "@/content/services";
+import type { ServiceGroup } from "@/content/services";
 import { siteConfig } from "@/content/site.config";
+
+const groupAccent: Record<ServiceGroup, string> = {
+  Build: "text-pillar-build",
+  Create: "text-pillar-create",
+  Grow: "text-pillar-grow",
+};
 
 const SiteFooter = () => (
   <footer className="border-t border-border bg-surface">
@@ -23,7 +30,7 @@ const SiteFooter = () => (
         <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7">
           {serviceGroups.map((group) => (
             <div key={group.name}>
-              <p className={`mb-4 font-mono text-xs uppercase text-pillar-${group.name.toLowerCase()}`}>{group.name}</p>
+              <p className={`mb-4 font-mono text-xs uppercase ${groupAccent[group.name]}`}>{group.name}</p>
               <ul className="space-y-3">
                 {services.filter((service) => service.group === group.name).map((service) => (
                   <li key={service.slug}><Link className="footer-link" to={`/services/${service.slug}`}>{service.title}</Link></li>

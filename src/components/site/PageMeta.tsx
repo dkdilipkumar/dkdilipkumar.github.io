@@ -23,7 +23,9 @@ export const PageMeta = () => {
     setMeta('meta[name="description"]', "name", "description", metadata.description);
     setMeta('meta[property="og:title"]', "property", "og:title", metadata.title);
     setMeta('meta[property="og:description"]', "property", "og:description", metadata.description);
+    setMeta('meta[property="og:type"]', "property", "og:type", "website");
     setMeta('meta[property="og:url"]', "property", "og:url", canonical);
+    setMeta('meta[name="twitter:card"]', "name", "twitter:card", "summary");
     setMeta('meta[name="twitter:title"]', "name", "twitter:title", metadata.title);
     setMeta('meta[name="twitter:description"]', "name", "twitter:description", metadata.description);
 

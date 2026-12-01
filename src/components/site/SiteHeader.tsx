@@ -3,6 +3,13 @@ import { ArrowUpRight, ChevronDown, Menu, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { serviceGroups, services } from "@/content/services";
+import type { ServiceGroup } from "@/content/services";
+
+const groupAccent: Record<ServiceGroup, string> = {
+  Build: "text-pillar-build",
+  Create: "text-pillar-create",
+  Grow: "text-pillar-grow",
+};
 
 const primaryLinks = [
   { label: "Work", to: "/projects" },
@@ -107,7 +114,7 @@ const SiteHeader = () => {
                 <div className="absolute left-1/2 top-full mt-3 grid w-[42rem] -translate-x-1/2 grid-cols-3 gap-6 border border-border bg-surface p-6 shadow-editorial">
                   {serviceGroupsWithLinks.map((group) => (
                     <div key={group.name}>
-                      <p className={`mb-2 font-mono text-xs uppercase text-pillar-${group.name.toLowerCase()}`}>{group.name}</p>
+                      <p className={`mb-2 font-mono text-xs uppercase ${groupAccent[group.name]}`}>{group.name}</p>
                       <p className="mb-4 max-w-[17rem] text-xs leading-5 text-muted-foreground">{group.description}</p>
                       <ul className="space-y-1">
                         {group.links.map((service) => (

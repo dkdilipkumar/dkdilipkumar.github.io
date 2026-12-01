@@ -89,6 +89,13 @@ export const routeMetadata: RouteMetadata[] = [
     schemaType: "WebPage",
   },
   {
+    path: "/projects/reelora",
+    title: "Reelora Case Study | Flutter Movie Discovery App | DK",
+    description: "A verified look at Reelora, a Flutter movie and TV discovery app built with Firebase and TMDb data.",
+    indexable: true,
+    schemaType: "WebPage",
+  },
+  {
     path: "/studio",
     title: "AI Content Studio | DK",
     description: "AI-assisted video production shaped by storytelling, creative direction, and careful human review.",
