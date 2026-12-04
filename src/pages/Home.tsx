@@ -257,7 +257,7 @@ const Home = () => {
               </div>
               <div className="flex flex-col justify-center border-t border-border p-6 md:col-span-7 md:border-l md:border-t-0 md:p-10">
                 <div className="flex items-center gap-3">
-                  <img alt="" className="h-10 w-10 rounded-sm" height="512" loading="lazy" src={reelora.media.length ? projects.find((project) => project.slug === "reelora")?.media[0]?.src : ""} width="512" />
+                  {reelora.icon && <img alt="" className="h-10 w-10 rounded-sm" height={reelora.icon.height} loading="lazy" src={reelora.icon.src} width={reelora.icon.width} />}
                   <span className="eyebrow text-brand-success">Available on PhonePe Appstore</span>
                 </div>
                 <h3 className="mt-6 font-display text-3xl font-bold md:text-4xl">Reelora</h3>
