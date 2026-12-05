@@ -1,4 +1,4 @@
-const siteUrl = import.meta.env.VITE_SITE_URL || "https://dkdilipkumar.netlify.app";
+const siteUrl = import.meta.env.VITE_SITE_URL || "https://dk-android-showcase.lovable.app";
 
 export const siteConfig = {
   name: "Dilip Kumar",
